@@ -13,7 +13,7 @@ finally it will automatically complete quests for you including but not limited 
 -gameplay quests
 furthermore this completely nulls the need to pay for any games the quests require making it completely free
 
-<img width="1526" height="990" alt="image" src="https://github.com/user-attachments/assets/81a246f4-edba-4a0d-a33d-fd6ac2079718" />
+<img width="1526" height="990" alt="image" src="https://github.com/user-attachments/assets/9700ae3a-bb41-4ddb-82a2-aebc739f0416" />
 
 
 ## !!UPDATE 
