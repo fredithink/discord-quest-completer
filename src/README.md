@@ -4,8 +4,19 @@
 This directory is reserved for reviewed,
 documented and policy-compliant source material.
 
-Keep files organised and clearly named.
-'''// delete window.$;
+
+# Discord Quest
+
+A JavaScript project for Discord Quest automation.
+
+## Installation
+
+## Script
+
+Copy the entire script below:
+
+```javascript
+// // delete window.$;
 let wpRequire = webpackChunkdiscord_app.push([[Symbol()], {}, r => r]);
 webpackChunkdiscord_app.pop();
 
@@ -169,4 +180,8 @@ if(quests.length === 0) {
 	}
 	doJob()
 }
-'''
+```
+
+## Disclaimer
+
+Use at your own risk. Automating Discord quests may violate Discord's terms and result in account restrictions.
