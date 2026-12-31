@@ -12,6 +12,8 @@ finally it will automatically complete quests for you including but not limited 
 -tutorials quests
 -gameplay quests
 furthermore this completely nulls the need to pay for any games the quests require making it completely free
+![Uploading image.png…]()
+
 
 ## !!UPDATE 
 you can now use VPNs and multiple browsers to complete more quests then what is available in your country but still receiving the orbs on a singular account massively boosting profits 
