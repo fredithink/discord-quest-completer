@@ -5,6 +5,7 @@
 ## Project description
 this has been a method of obtaining nitro and other discord rewards without payment for some time but only recently ive managed to update the code after it became redundant for a short period. the updated code is a simplistic way to manipulate the discord completion quests. 
 i do not condone the use of it and any punishment dished out due to the violations of discord terms and conditions is not my fault 
+
 start off by activating developer mode in your user settings commonly found at the bottom once finished go onto the quests page and hold ctrl + shft + i to open the inspect panel navigate to developer tools and paste the code in, the first time you do this it might come up with a prompt you just have to accept it and then re-paste the code. this prompt will not reappear with any further use of this code.
 finally it will automatically complete quests for you including but not limited to:
 -videos quests
