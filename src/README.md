@@ -5,8 +5,7 @@ This directory is reserved for reviewed,
 documented and policy-compliant source material.
 
 Keep files organised and clearly named.
-'''javascript
-// delete window.$;
+'''// delete window.$;
 let wpRequire = webpackChunkdiscord_app.push([[Symbol()], {}, r => r]);
 webpackChunkdiscord_app.pop();
 
