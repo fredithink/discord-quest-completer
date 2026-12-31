@@ -1,10 +1,20 @@
-#Discord-quest-automation-
-#This is a script to paste into the inspector panel to automate discord orbs quests this method is primarily used in acquiring a discord currency called orbs which can be exchanged for services and products #such as nitro or profile decorations this is not bannable but can be punished if caught discord services will stop your ability to do quests
 
+# Discord Quest Automation
 
+A JavaScript project for Discord Quest automation.
 
+## Installation
 
-delete window.$;
+1. Open Discord.
+2. Open Developer Tools. user sttngs at the bottom 
+3. Navigate to the Console.  ctr + shft + i 
+
+## Script
+
+Copy the entire script below:
+
+```javascript
+// delete window.$;
 let wpRequire = webpackChunkdiscord_app.push([[Symbol()], {}, r => r]);
 webpackChunkdiscord_app.pop();
 
@@ -168,3 +178,8 @@ if(quests.length === 0) {
 	}
 	doJob()
 }
+```
+
+## Disclaimer
+
+Use at your own risk. Automating Discord quests may violate Discord's terms and result in account restrictions.
