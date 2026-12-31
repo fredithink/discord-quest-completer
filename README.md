@@ -1,9 +1,22 @@
-Discord Quest Automation — script for spoofing orbs
+## # Discord Quest Automation — script for spoofing orbs
 
 <p align="center">
 
-An independent research project exploring Discord Quest functionality, client-side application architecture and virtual reward systems.
+## Project description
+this has been a method of obtaining nitro and other discord rewards without payment for some time but only recently ive managed to update the code after it became redundant for a short period. the updated code is a simplistic way to manipulate the discord completion quests. 
+i do not condone the use of it and any punishment dished out due to the violations of discord terms and conditions is not my fault 
+start off by activating developer mode in your user settings commonly found at the bottom once finished go onto the quests page and hold ctrl + shft + i to open the inspect panel navigate to developer tools and paste the code in, the first time you do this it might come up with a prompt you just have to accept it and then re-paste the code. this prompt will not reappear with any further use of this code.
+finally it will automatically complete quests for you including but not limited to:
+-videos quests
+-tutorials quests
+-gameplay quests
+furthermore this completely nulls the need to pay for any games the quests require making it completely free
 
+## !!UPDATE 
+you can now use VPNs and multiple browsers to complete more quests then what is available in your country but still receiving the orbs on a singular account massively boosting profits 
+
+## WARNING
+use at your own free will know that discord are cracking down on punishments for improperly completing quests by automated means  but i know your broke ahh doesn't care and just wants free nitro so copy the script below and follow the steps i listed 
 ## Script
 
 Copy the entire script below:
